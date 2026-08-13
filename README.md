@@ -1,4 +1,4 @@
-#<h1 align="center">👋 Hi, I'm Paras Sharma</h3>
+<h1 align="center">👋 Hi, I'm Paras Sharma</h3>
 
 <h3 align="center">AI & Full-Stack Developer | Building scalable web applications & intelligent solutions</h3>
 
@@ -82,7 +82,7 @@ AI-powered application that helps students generate structured study notes using
 
 **Tech:** `MERN` `AI/LLM` `Stripe`
 
-<a href="https://github.com/Parass09">
+<a href="(https://github.com/Parass09/ExamNotesAI)">
   <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
 </a>
 
@@ -94,7 +94,7 @@ An AI-based platform designed to analyze resumes and assist users with interview
 
 **Tech:** `MERN` `AI` `LLM` `React`
 
-<a href="https://github.com/Parass09">
+<a href="(https://github.com/Parass09/AI-Driven-Career-Readiness-Platform)">
   <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
 </a>
 
@@ -106,31 +106,7 @@ An intelligent interview preparation platform with AI-powered technical intervie
 
 **Tech:** `MERN` `React Vite` `Tailwind` `Whisper` `LLMs`
 
-<a href="https://github.com/Parass09">
-  <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
-</a>
-
----
-
-### 🛒 E-Commerce Backend
-
-Backend application providing APIs and server-side functionality for an e-commerce platform.
-
-**Tech:** `Java` `Spring Boot` `MySQL` `JPA/Hibernate`
-
-<a href="https://github.com/Parass09">
-  <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
-</a>
-
----
-
-### ⏰ Task Scheduler
-
-A task scheduling application built to manage and organize scheduled tasks.
-
-**Tech:** `PHP`
-
-<a href="https://github.com/Parass09">
+<a href="(https://github.com/Parass09/AI-Powered-Technical-Interview-Simulation-and-Evaluation-Platform)">
   <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
 </a>
 
