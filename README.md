@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I'm Paras Sharma</h3>
 
-<h3 align="center">AI & Full-Stack Developer | Building scalable web applications & intelligent solutions</h3>
+<h3 align="center">AI Full-Stack Developer | Building scalable web applications & intelligent solutions</h3>
 
 <p align="center">
   <a href="https://github.com/Parass09">
